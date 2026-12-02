@@ -10,7 +10,7 @@ namespace Tyuiu.MikhailichenkoAI.Sprint7.Project.V3.Lib
     {
         public int TeacherId { get; set; }
         public string TeacherFullName { get; set; } = string.Empty;
-        public string TeacherAddress { get; set; } = string.Empty;
+        public string TeacherAddress { get; set; } = string.Empty; 
         public string TeacherPosition { get; set; } = string.Empty;
         public string SubjectCode { get; set; } = string.Empty;
         public string SubjectName { get; set; } = string.Empty;

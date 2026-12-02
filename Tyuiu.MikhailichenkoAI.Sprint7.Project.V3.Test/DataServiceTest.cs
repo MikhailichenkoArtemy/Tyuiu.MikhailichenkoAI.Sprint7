@@ -143,7 +143,7 @@ namespace Tyuiu.MikhailichenkoAI.Sprint7.Project.V3.Test
 
             Assert.AreEqual(252, byDept["Прикладная информатика"]);
             Assert.AreEqual(180, byDept["Высшая математика"]);
-            Assert.AreEqual(324, byPos["Профессор"]);
+            Assert.AreEqual(324, byPos["Профессор"]); 
             Assert.AreEqual(2, byCtrl["Экзамен"]);
         }
     }
